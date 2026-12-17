@@ -34,6 +34,16 @@ if correct_password=='password':
 else:
     print('Access denied')
 
+student_score=int(input('enter student score'))
+attendance_score=int(input('enter attendance score'))
+if student_score>=90:
+    if attendance_score>80:
+        print('excellent student')
+    else:
+        print('goodscore')
+else:
+    print('good score, but attendance needs improvement')
+
 
 
  

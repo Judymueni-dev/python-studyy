@@ -16,3 +16,17 @@ elif type(x)==int:
     print('integer detected')
 else:
     print('unknown type')
+
+x=7
+y=14
+
+if x % 2==0:
+    if x % 2 ==0:
+        print('x and y are both even')
+    else:
+        print('only x is even')
+else:
+    if y % 2==0:
+        print('only y is even')
+    else:
+        print('Neither x nor y are even')
